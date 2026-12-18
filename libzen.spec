@@ -6,21 +6,21 @@
 
 Summary:	Shared library for mediainfo
 Name:		libzen
-Version:		0.4.41
-Release:		4
-License:		BSD
+Version:		0.4.42
+Release:		1
+License:		BSD-2-Clause
 Group:		System/Libraries
 Url:		https://zenlib.sourceforge.net/
 Source0:	https://mediaarea.net/download/source/%{name}/%{version}/%{name}_%{version}.tar.bz2
 Patch0:		libzen-0.4.41-fix-build.patch
-Patch1:		libzen-0.4.41-fix-pkgconfig-file-template.patch
+Patch1:		libzen-0.4.42-fix-pkgconfig-file-template.patch
 BuildRequires:		cmake
 BuildRequires:		dos2unix
 BuildRequires:		doxygen
 BuildRequires:		make
 
 %description
-Shared library for libmediainfo and mediainfo-gui.
+Shared library for libmediainfo and mediainfo GUI.
 
 #-----------------------------------------------------------------------------
 
@@ -29,7 +29,7 @@ Summary:	Shared library for mediainfo
 Group:		System/Libraries
 
 %description -n %{libname}
-Shared library for libmediainfo and mediainfo-gui.
+Shared library for libmediainfo and mediainfo.
 
 %files -n %{libname}
 %doc *.txt
